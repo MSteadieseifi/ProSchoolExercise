@@ -1,14 +1,13 @@
-# PRD & Prototype Sprint
+# PRD & Prototype Sprint (Module 4)
 
-> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 2 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It deepens the top feature from your `roadmap-prd-prototype.md` and feeds the **Roadmap, PRD & Prototype** slide of your Module 6 deck.
+## Pick & scope with MoSCoW
+- **The “Now” feature I’m scoping (name + one-line core description):** B1 — One-Click Compliance Checklist
+- **My finalized Must-Haves (after overriding the AI):** M01 - Single-screen compliance checklist, M02 - Pre-fill mandatory fields from reliable existing data, M03 - Review and correct permitted pre-filled information, M04 - Single submission action, M05 - Mandatory field validation with inline error messages, M06 - Secure submission with clear success or failure confirmation
+- **What I demoted from Must → Should/Won’t, and why:** Bulk compliance approvals because of high effort
 
-## Responses
+## Generate your Simplified PRD
+- **One thing my PRD makes explicit that a vague brief would have missed:** The PRD explicitly states that existing data can be pre-filled, but mandatory human verification cannot be bypassed, missing information must never be fabricated, and invalid submissions must be blocked.
 
-- **The "Now" feature I'm scoping (name + one-line core description):** _(not filled in)_
-- **My finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What I demoted from Must → Should/Won't, and why:** _(not filled in)_
-- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
-- **Where the prototype revealed a gap in my PRD logic (what I updated):** _(not filled in)_
-- **My shareable prototype URL:** _(not filled in)_
+## Prompt-to-prototype sprint
+- **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** The initial requirements assumed that existing fleet, driver and route information would be available and accurate. Walking through the proposed prototype exposed an unanswered question: what happens when that information is missing, outdated or incorrect?
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://github.com/MSteadieseifi/ProSchoolExercise/blob/main/04-roadmap/routelogic-velocity-simplified-prd.html
