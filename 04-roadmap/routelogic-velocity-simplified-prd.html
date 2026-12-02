@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RouteLogic Velocity · Simplified PRD</title><style>
+  
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Saans', system-ui, sans-serif; background: #07162C; color: #ffffff; line-height: 1.65; min-height: 100vh; -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(ellipse at 20% 0%, rgba(34,211,238,0.12) 0%, transparent 55%); }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, h4 { font-family: 'Saans', system-ui, sans-serif; color: #fff; }
+  strong, b { color: #fff; }
+  code { background: rgba(34,211,238,0.14); padding: 2px 7px; border-radius: 4px; font-size: 13px; color: #67e8f9; font-family: 'Antarctican Mono', monospace; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 34px 26px 90px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+  .crumbs { display: flex; align-items: center; gap: 14px; }
+  .crumbs img { height: 32px; }
+  .back-link { font-family: 'Antarctican Mono', monospace; font-size: 12px; color: #ffffff; padding: 8px 14px; border-radius: 8px; border: 1px solid rgba(34,211,238,0.22); background: rgba(34,211,238,0.06); transition: all .2s; }
+  .back-link:hover { color: #22d3ee; border-color: rgba(34,211,238,0.5); }
+  .doc { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 32px 36px; }
+  .kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .18em; color: #22d3ee; font-weight: 800; }
+  .doc h1 { font-size: 28px; font-weight: 900; margin: 6px 0 4px; }
+  .meta { font-family: 'Antarctican Mono', monospace; font-size: 12px; color: #ffffff; margin-bottom: 18px; }
+  .doc h2 { font-size: 18px; margin: 26px 0 4px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.08); }
+  .doc h3 { font-size: 14px; color: #67e8f9; margin: 16px 0 4px; letter-spacing: .02em; }
+  .doc p { margin: 6px 0; font-size: 14.5px; }
+  .doc ul { margin: 6px 0 6px 20px; }
+  .doc li { margin: 4px 0; font-size: 14px; }
+  .callout { background: rgba(34,211,238,0.07); border-left: 3px solid #22d3ee; border-radius: 8px; padding: 12px 16px; margin: 12px 0; font-size: 14px; }
+  .pill { display:inline-block; font-family:'Antarctican Mono',monospace; font-size:10px; letter-spacing:.04em; text-transform:uppercase; color:#0a1628; background:#22d3ee; border-radius:6px; padding:3px 8px; font-weight:700; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13.5px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+  th { font-family: 'Antarctican Mono', monospace; font-size: 10px; letter-spacing: .04em; text-transform: uppercase; color: #ffffff; }
+  .note { font-size: 12.5px; color: #ffffff; margin-top: 22px; font-style: italic; }
+
+@media(max-width:600px){.wrap{padding:18px 12px 40px}.doc{padding:20px 16px}.doc h1{font-size:24px}th,td{padding:7px 5px}table{font-size:12px}} @media print{body{background:white;color:#17253a}.doc{background:white;border:0;padding:0}.wrap{max-width:none;padding:0}.topbar{display:none}h1,h2,h3,h4,strong,b,.meta,.note,th{color:#17253a!important}td,th{border-color:#ccd5df}h2,h3{break-after:avoid}tr{break-inside:avoid}.callout{background:#edf7fa}code{color:#164e63}}</style></head><body><div class="wrap"><div class="topbar"><div class="crumbs"><strong>RouteLogic <span style="color:#22d3ee">Velocity</span></strong></div><button class="back-link" style="cursor:pointer" onclick="window.print()">Print / Save PDF</button></div><main class="doc">
+<div class="kicker">Simplified PRD · B1 · Velocity</div><h1>One-Click Compliance Checklist</h1><div class="meta">Author: Me · Status: Draft · Target: High-Fidelity Prototype</div>
+<h2>1 · The Big Picture</h2><h3>Vision</h3><p>Enable fleet coordinators to complete mandatory compliance checks on one pre-filled screen without unnecessary administrative effort or compromising compliance integrity.</p>
+<h3>Press release</h3><p><b>RouteLogic Velocity introduces One-Click Compliance: less administration, more time for dispatch.</b> Fleet coordinators face a 14.6-minute compliance workflow against a 3-minute benchmark; daily workflow completion drops from 71% at route assignment to 48% at compliance.</p><p>Coordinators can review trusted existing data, correct permitted values, complete outstanding checks and submit once. We aim to reduce completion time to seven minutes or less and raise compliance completion to 65%, without weakening mandatory checks or enterprise management value.</p>
+<h3>Success metrics</h3><p><b>Primary — Compliance Workflow Completion Rate:</b> 48% → ≥65% (+17 percentage points; +35.4% relative). Measure eligible daily workflow starters who complete compliance that operational day.</p><p><b>Guardrail — Manager Compliance CSAT:</b> maintain ≥3.9/5. Mandatory compliance and audit integrity must not degrade. <b>Decision:</b> four-week pilot after MVP release; proceed if primary target is met, time improves and guardrails hold.</p>
+<h2>2 · The Details</h2><h3>User stories</h3><ul>
+<li><b>US01 · Avoid re-entry:</b> As a fleet coordinator, I want existing fleet, driver and route data pre-filled so that I avoid repetitive entry. <b>Acceptance:</b> available trusted values match mock sources; permitted corrections happen in place; missing values are never invented.</li>
+<li><b>US02 · Finish in one place:</b> As a fleet coordinator, I want all mandatory checks on one screen so that I can return to dispatch faster. <b>Acceptance:</b> all required inputs are accessible on one screen; one submit action; invalid or incomplete checks block submission with inline instructions.</li>
+<li><b>US03 · Submit confidently:</b> As a fleet coordinator, I want clear submission confirmation so that I do not repeat work. <b>Acceptance:</b> valid submission creates one simulated record with reference and timestamp; failure retains input and allows retry; duplicate clicks create no additional records.</li></ul>
+<h3>Screens to build (exactly three)</h3><ul>
+<li><b>1 · Daily Dispatch (entry):</b> RouteLogic header, coordinator role, operational date, fleet/route summary, route assignment Completed, compliance Pending, <code>Open Compliance Checklist</code> button. Minimal existing-workflow representation, not a dashboard redesign.</li>
+<li><b>2 · Compliance Checklist (core):</b> date and fleet reference, pre-filled fleet/driver/route IDs with source labels, permitted editable fields, outstanding mandatory inputs, unchecked human verification boxes, required markers, inline errors/status and one <code>Submit Compliance</code> button.</li>
+<li><b>3 · Confirmation:</b> success icon, Completed status, simulated reference ID, fleet/route, timestamp, completed checks summary and <code>Return to Dispatch</code> button. Entry screen then shows Completed.</li></ul>
+<h3>Functional requirements · Must Have</h3><table><thead><tr><th>ID</th><th>Requirement / measurable rule</th></tr></thead><tbody>
+<tr><td>FR01 · M01</td><td>All in-scope mandatory fields and checks accessible on one screen.</td></tr>
+<tr><td>FR02 · M02</td><td>100% of eligible available trusted mock values pre-filled accurately.</td></tr>
+<tr><td>FR03 · M03</td><td>Every permitted editable field can be corrected in place.</td></tr>
+<tr><td>FR04 · M04</td><td>Exactly one submission action for a valid checklist; no intermediate confirmation.</td></tr>
+<tr><td>FR05 · M05</td><td>100% of invalid or incomplete mandatory submissions blocked.</td></tr>
+<tr><td>FR06 · M05</td><td>Every validation error identifies the field and corrective action.</td></tr>
+<tr><td>FR07 · M06</td><td>Exactly one simulated record per successful checklist, including values, reference, timestamp and coordinator ID.</td></tr>
+<tr><td>FR08 · M06</td><td>Every attempt returns explicit success or failure; failure retains input.</td></tr></tbody></table>
+<h3>Smart behaviors · response logic</h3><table><thead><tr><th>Situation (if)</th><th>Outcome (then)</th></tr></thead><tbody>
+<tr><td><span class="pill">Trusted data</span></td><td>Populate exact eligible source values; label as pre-filled.</td></tr>
+<tr><td><span class="pill">Missing / stale</span></td><td>Missing: leave blank. Stale: flag for review. Require permitted correction or verification; block unresolved required data.</td></tr>
+<tr><td>Correction</td><td>Update editable values; protect read-only fields and explain restrictions.</td></tr>
+<tr><td>Invalid / unchecked</td><td>Block submission, show actionable inline errors, preserve other inputs.</td></tr>
+<tr><td>Valid / submitting</td><td>Submit once; disable action while pending; reject duplicate records.</td></tr>
+<tr><td>Failure</td><td>Keep form state, show error, enable retry.</td></tr>
+<tr><td>Success</td><td>Create one local record, show confirmation; return to dispatch with Completed status.</td></tr>
+</tbody></table>
+<h3>Technical constraints</h3><ul><li>No external APIs, AI, login, backend, database or production integrations. Fictional local mock data only; simulate one coordinator and permissions.</li><li>React <code>useState</code> only; no localStorage or routing library. Use standard React/CSS and onClick/onChange; switch between three screens using state.</li><li>Two-week sprint: 2 engineers (20 gross engineer-days), 1 designer, 1 CS Lead. Indicative allocation: 14 days core requirements, 2 instrumentation, 4 testing/contingency. No Should Have committed.</li></ul>
+<div class="callout"><b>Simplify the workflow, not the compliance requirements.</b> Never infer missing data or auto-check human verifications. One-click means one submission action after required review, not automatic compliance approval.</div>
+<h2>3 · The Logistics</h2><h3>Features out</h3><ul><li><b>Won’t have now:</b> AI decisions, automatic submission, custom checklist builder, third-party integrations, bulk approvals, new analytics, audit PDF export (B9), dashboard redesign (B4), handoff/report automation (B3/B2), or bypassing mandatory checks.</li><li><b>Should Have — deferred from prototype:</b> direct dispatch shortcut in production, draft saving, field highlighting, grouping and progress counter. The prototype entry button is only a navigation stub.</li><li><b>Could Have — V2:</b> keyboard shortcuts, preferences, contextual help, mobile/tablet optimization and personalized presentation.</li></ul>
+<h3>Edge cases</h3><ul><li><b>Missing, incorrect or stale data:</b> require permitted correction or verification; block if unresolved. Never fabricate values.</li><li><b>Invalid or incomplete checks:</b> block, explain and retain valid inputs.</li><li><b>Failure / duplicate click:</b> preserve inputs, allow retry and prevent duplicate records.</li><li><b>Leaving incomplete / reopening:</b> warn before discarding unsaved changes; completed checklist opens read-only. Refresh resets mock state.</li><li><b>Safety / hallucination guard:</b> only predefined mock data or permitted user input; never auto-verify. Confirmation is simulated, not a legally valid declaration.</li></ul>
+<h3>Decision log</h3><ul><li><b>D01 · One screen, not a dashboard redesign:</b> target the 14.6-minute bottleneck; defer unrelated navigation and reporting improvements.</li><li><b>D02 · Deterministic pre-fill, not AI automation:</b> retain human verification and existing compliance controls; accept necessary manual checks.</li></ul>
+<h3>Evals</h3><ul><li><b>Accuracy:</b> 100% of eligible pre-filled values match mock sources; zero fabricated values, including missing/stale scenarios.</li><li><b>Time-on-task:</b> median ≤7 minutes from checklist entry to confirmation, with at least five representative coordinators completing realistic scenarios unaided.</li><li><b>Safety:</b> 100% of unsafe submissions blocked; zero invalid or duplicate records and zero bypassed mandatory checks.</li></ul><p><b>Prototype gate:</b> Go if all three pass; iterate if only time fails; no-go for any safety failure. The later pilot validates the 48% → 65% completion target and manager CSAT guardrail.</p>
+<p class="note">Draft assumptions: compliance-specific qualitative causes, actual mandatory fields, permissions and source reliability require discovery. Confirm the baseline denominator and comparable time measurement before the pilot. Estimates and targets are proposed; prototype tests do not establish production compliance or retention. Based on the RouteLogic Velocity discovery and MoSCoW discussions; layout adapted from the supplied PulseAI sample.</p>
+</main></div></body></html>
