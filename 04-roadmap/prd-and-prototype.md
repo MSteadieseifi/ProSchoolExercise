@@ -10,4 +10,4 @@
 
 ## Prompt-to-prototype sprint
 - **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** The initial requirements assumed that existing fleet, driver and route information would be available and accurate. Walking through the proposed prototype exposed an unanswered question: what happens when that information is missing, outdated or incorrect?
-- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://github.com/MSteadieseifi/ProSchoolExercise/blob/main/04-roadmap/routelogic-velocity-simplified-prd.html
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://github.com/MSteadieseifi/ProSchoolExercise/blob/main/04-roadmap/routelogic-velocity-prototype.html
