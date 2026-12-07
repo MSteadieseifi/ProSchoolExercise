@@ -15,6 +15,8 @@
 - **Did it underweight something your M3 cohort/funnel data strongly supports?:** B6
 
 ## Generate your interactive roadmap
-- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** Remove redundant inputs / consolidate checks, Pre-fill trusted route and fleet data
-- **What I cut, and the “no” I’m protecting the scope from:** Smart Daily Report Auto-Fill
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** B6 Driver Alert Notifications
+- **What I cut, and the “no” I’m protecting the scope from:** B2 Smart Daily Report Auto-Fill, 
+B4 Mobile-First Coordinator Dashboard, 
+B8 Fleet Analytics Manager View,
 - **Prototype/roadmap screenshot link (paste into your deliverables):** https://github.com/MSteadieseifi/ProSchoolExercise/blob/main/04-roadmap/routelogic-velocity-roadmap.html
